@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Hugging Face build artifacts
+build/
+
+# Exported tokenizer files (regenerated via scripts/export_hf_tokenizer.py)
+hf_tokenizer/tokenizer.json
+hf_tokenizer/tokenizer_config.json
+hf_tokenizer/special_tokens_map.json
+
